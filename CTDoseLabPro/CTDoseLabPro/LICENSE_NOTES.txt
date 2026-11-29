@@ -1,0 +1,4 @@
+Code: free for educational and research use; please cite "CT Dose Lab Pro" in theses and papers.
+CT sample images: de-identified DICOM test images from the pydicom project (https://github.com/pydicom/pydicom-data).
+Verify upstream licence terms before any redistribution outside education.
+Attenuation values are NIST-style approximations; dose values are model-based. Not for clinical use.
